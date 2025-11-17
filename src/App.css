@@ -1,0 +1,184 @@
+/* Global dark theme */
+body {
+  background-color: #0f0f0f;
+  color: #e0e0e0;
+  font-family: "Titillium Web", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header */
+.header {
+  background-color: #1a1a1a;
+  text-align: center;
+  height: 650px;
+  border-bottom: 2px solid #444;
+  background-image: url(./assets/freedom.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  color: #0a0403;
+  text-shadow: 0 0 15px #d32f2f;
+  padding-bottom: 20px;
+}
+
+.aotLogo {
+  width: 160px;
+  margin-top: 10px;
+  padding-top: 135px;
+  padding-bottom: 50px;
+}
+
+/* Scoreboard */
+.scoreboard {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 10px;
+  font-size: 1.2rem;
+}
+
+.scoreboard span {
+  color: #fbc02d;
+  font-weight: bold;
+}
+
+/* Card container */
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 20px;
+  padding: 30px 200px;
+}
+
+/* Individual card */
+.card {
+  background-color: #1e1e1e;
+  border: 2px solid #333;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #d32f2f;
+}
+
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.card p {
+  margin-top: 8px;
+  font-size: 1rem;
+  color: #f5f5f5;
+}
+
+/* Modals */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(15, 15, 15, 0.95);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background-color: #222;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  border: 2px solid #d32f2f;
+  box-shadow: 0 0 20px #d32f2f;
+}
+
+.modal-logo {
+  width: 100px;
+  margin-bottom: 20px;
+}
+
+.modal-content h2 {
+  color: #f44336;
+  margin-bottom: 10px;
+}
+
+.modal-content p {
+  font-style: italic;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.modal-content button {
+  background-color: #d32f2f;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.modal-content button:hover {
+  background-color: #b71c1c;
+}
+
+/* Loading screen */
+.loading-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #0f0f0f;
+}
+
+.loading-logo img {
+  width: 150px;
+  margin-bottom: 20px;
+}
+
+.loading-text {
+  font-size: 1.5rem;
+  color: #f5f5f5;
+  margin-bottom: 20px;
+}
+
+.loading-bar {
+  width: 80%;
+  height: 10px;
+  background-color: #333;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.loading-progress {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, #d32f2f, #f44336);
+  animation: loading 1.5s infinite;
+}
+
+@keyframes loading {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
